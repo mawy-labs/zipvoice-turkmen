@@ -2,7 +2,9 @@
 
 Lightweight, CPU-friendly **24 kHz Turkmen (`tk`) text-to-speech** from **[Mawy Labs](https://mawylabs.com)**, fine-tuned and 2-stage distilled from [`k2-fsa/ZipVoice`](https://github.com/k2-fsa/ZipVoice) (`ZipVoice-Distill`).
 
-**Weights & Audio Demos:** [huggingface.co/mawy-labs/zipvoice-turkmen](https://huggingface.co/mawy-labs/zipvoice-turkmen)
+**Weights & Audio Demos:** [huggingface.co/mawy-labs/zipvoice-turkmen](https://huggingface.co/mawy-labs/zipvoice-turkmen) · **Audio Showcase:** [Live Space](https://huggingface.co/spaces/mawy-labs/zipvoice-turkmen-demo) · **Clone Your Voice Free:** [Open in Google Colab](https://colab.research.google.com/github/mawy-labs/zipvoice-turkmen/blob/main/zipvoice_turkmen_voice_cloning.ipynb)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mawy-labs/zipvoice-turkmen/blob/main/zipvoice_turkmen_voice_cloning.ipynb)
 
 This repository contains the standalone Python inference engine (`synthesizer.py`), Turkmen text normalization and IPA G2P frontend (`frontend/`), configuration (`config.json`), and a bundled CC-0 Turkmen reference clip (`reference.wav` / `reference.txt`). ONNX model weights live on Hugging Face and are downloaded automatically via `from_pretrained()`.
 
