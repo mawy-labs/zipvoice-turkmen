@@ -1,0 +1,27 @@
+{
+  "model_name": "zipvoice-turkmen",
+  "organization": "mawy-labs",
+  "architecture": "ZipVoice-Distill (2-stage distilled ONNX)",
+  "default_variant": "int8",
+  "variants": {
+    "int8": {
+      "text_encoder": "onnx/text_encoder_int8.onnx",
+      "fm_decoder": "onnx/fm_decoder_int8.onnx"
+    },
+    "fp32": {
+      "text_encoder": "onnx/text_encoder.onnx",
+      "fm_decoder": "onnx/fm_decoder.onnx"
+    }
+  },
+  "num_step": 8,
+  "guidance_scale": 3.0,
+  "speed": 0.92,
+  "t_shift": 0.5,
+  "feat_scale": 0.1,
+  "target_rms": 0.1,
+  "sample_rate": 24000,
+  "num_threads": 4,
+  "vocoder_repo": "charactr/vocos-mel-24khz",
+  "default_ref_wav": "reference.wav",
+  "default_ref_text": "reference.txt"
+}

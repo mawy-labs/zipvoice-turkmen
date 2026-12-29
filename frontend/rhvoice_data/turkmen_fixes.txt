@@ -1,0 +1,68 @@
+; RHVoice Turkmen user dictionary overrides
+; Syntax: exact `word=repl` (always takes precedence) and prefix `stem=repl*`
+
+; 1. Wrong long-vowel homographs (baş=head vs ba:ş=sore, biz=we vs bi:z=awl)
+; Note: dag (da:g = mountain) and inmek (i:nmek = descend) are genuinely long in Turkmen; keep RHVoice defaults.
+baş=baş*
+bizde=bizde*
+biznes=biz~nes~*
+
+; 2. Verb stems hijacked by long-vowel nouns (a:ý=moon, ba:r=exists, ýa:z=spring, ýa:t=memory)
+aýd=aýd*
+aýdyň=a:ýdyň
+barm=barm*
+ýazdy=ýazdy*
+ýatdy=ýatdy*
+saklan=saklan*
+oýnanok=oýnanok
+
+; 3. Possessive :n|| greedy stem collisions
+günün=günün*
+elin=elin*
+tarapyn=tarapyn*
+gidişin=gidişin*
+ýanyna=ýa:nyna
+ýanyny=ýa:nyny
+aýyny=aýyny
+
+; 4. Greedy short-prefix hijacks (u:||, o:n||, mo:||, a:k||, a:b||, ha:s||, o:r||, po:l||, a:w||, i:n||)
+ugry=ugry*
+ugru=ugru*
+umuman=umuman*
+onsoň=onsoň*
+model=model*
+motiw=motiw*
+montaž=montaž*
+mono=mono*
+most=mos~t*
+akkaunt=akkaunt*
+aktýor=aktýor*
+abraý=abraý*
+hasrat=hasrat*
+original=original*
+polimer=polimer*
+polipropilen=polipropilen*
+awtoduralga=awtoduralga*
+awtoýol=awtoýo:l*
+informatika=informatika*
+gazysy=gazysy*
+
+; 5. Loanword alveolar s~/z~ & st-assimilation fixes
+sistem=s~is~tem
+instagram=ins~tagram*
+infrastruktura=infras~truktura*
+orkestr=orkes~tr*
+smartfon=s~martfon*
+status=s~tatus~*
+serwer=s~erwer*
+serwis=s~erwis~*
+skaner=s~kaner*
+restoran=res~toran*
+standart=s~tandart*
+stambul=s~tambul*
+studiýa=s~tudiýa*
+tekst=teks~t*
+brauzer=brauz~er*
+dizaýn=diz~aýn*
+funksional=funks~ional*
+mestan=mes~tan
