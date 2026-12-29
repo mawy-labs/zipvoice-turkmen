@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import pathlib
 import re
 import struct
@@ -13,7 +14,7 @@ try:
 except ImportError:
     from turkmen_text import clean_turkmen_latin, turkmen_latin_to_cyrillic_with_map
 
-RHVOICE_LANG_DIR = pathlib.Path(__file__).resolve().parent / "rhvoice_data"
+RHVOICE_LANG_DIR = pathlib.Path(os.path.abspath(__file__)).parent / "rhvoice_data"
 RHVOICE_FIXES_PATH = RHVOICE_LANG_DIR / "turkmen_fixes.txt"
 
 # RHVoice uses FST symbol IDs: 0 = <eps>, 1 = identity/boundary, 2..n_sym+1 = file symbol table.

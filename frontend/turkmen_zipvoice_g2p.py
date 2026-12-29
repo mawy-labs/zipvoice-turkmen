@@ -12,12 +12,13 @@ Pipeline:
 
 from __future__ import annotations
 
+import os
 import pathlib
 import re
 import sys
 from typing import Optional
 
-THIS_DIR = pathlib.Path(__file__).resolve().parent
+THIS_DIR = pathlib.Path(os.path.abspath(__file__)).parent
 if str(THIS_DIR) not in sys.path:
     sys.path.insert(0, str(THIS_DIR))
 

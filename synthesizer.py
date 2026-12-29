@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import pathlib
 import re
 import time
@@ -31,7 +32,7 @@ try:
 except ImportError:
     from frontend import TurkmenZipVoiceG2P, normalize_turkmen
 
-PKG_DIR = pathlib.Path(__file__).resolve().parent
+PKG_DIR = pathlib.Path(os.path.abspath(__file__)).parent
 DEFAULT_REPO_ID = "mawy-labs/zipvoice-turkmen"
 _SENT_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
 
@@ -139,7 +140,11 @@ class TurkmenZipVoiceONNX:
         self._fm_in = [i.name for i in self.fm_decoder.get_inputs()]
         self._fm_out = self.fm_decoder.get_outputs()[0].name
 
-        self.frontend = TurkmenZipVoiceG2P(tokens_path=self.onnx_dir / "tokens.txt")
+        rhv_dir = self.model_dir / "frontend" / "rhvoice_data"
+        self.frontend = TurkmenZipVoiceG2P(
+            tokens_path=self.onnx_dir / "tokens.txt",
+            rhvoice_data_dir=rhv_dir if rhv_dir.is_dir() else None,
+        )
         self.fbank = _VocosFbank(sample_rate=self.sample_rate)
 
         if vocoder_path:
